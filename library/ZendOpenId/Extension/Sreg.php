@@ -247,7 +247,7 @@ class Sreg extends AbstractExtension
      */
     public function getTrustData(&$data)
     {
-        $data[get_class()] = $this->getProperties();
+        $data[get_class($this)] = $this->getProperties();
         return true;
     }
 
@@ -263,7 +263,7 @@ class Sreg extends AbstractExtension
     {
         if (is_array($this->_props) && count($this->_props) > 0) {
             $props = array();
-            $name = get_class();
+            $name = get_class($this);
             if (isset($data[$name])) {
                 $props = $data[$name];
             } else {
