@@ -23,7 +23,7 @@ class Session extends AbstractUser
     /**
      * Reference to an implementation of Zend\Session\Container object
      *
-     * @var \Zend\Session\Container $_session
+     * @var \Laminas\Session\Container $_session
      */
     private $_session = null;
 
@@ -31,12 +31,12 @@ class Session extends AbstractUser
      * Creates \ZendOpenId\Provider\User\Session object with given session
      * namespace or creates new session namespace named "openid"
      *
-     * @param \Zend\Session\Container $session
+     * @param \Laminas\Session\Container $session
      */
-    public function __construct(\Zend\Session\Container $session = null)
+    public function __construct(\Laminas\Session\Container $session = null)
     {
         if ($session === null) {
-            $this->_session = new \Zend\Session\Container("openid");
+            $this->_session = new \Laminas\Session\Container("openid");
         } else {
             $this->_session = $session;
         }

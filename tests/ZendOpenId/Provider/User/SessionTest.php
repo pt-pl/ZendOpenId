@@ -34,7 +34,7 @@ class SessionTest extends \PHPUnit_Framework_TestCase
     public function __construct()
     {
         $this->_user1 = new Session();
-        $this->_user2 = new Session(new \Zend\Session\Container("openid2"));
+        $this->_user2 = new Session(new \Laminas\Session\Container("openid2"));
     }
 
     /**
