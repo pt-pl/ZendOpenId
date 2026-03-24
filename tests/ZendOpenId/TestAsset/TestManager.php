@@ -9,8 +9,8 @@
 
 namespace ZendTest\Session\TestAsset;
 
-use Zend\EventManager\EventManagerInterface;
-use Zend\Session\AbstractManager;
+use Laminas\EventManager\EventManagerInterface;
+use Laminas\Session\AbstractManager;
 
 class TestManager extends AbstractManager
 {

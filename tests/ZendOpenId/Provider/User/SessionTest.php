@@ -10,7 +10,7 @@
 
 namespace ZendOpenIdTest;
 
-use Zend\OpenId;
+use Laminas\OpenId;
 use ZendOpenId\Provider\User\Session;
 
 

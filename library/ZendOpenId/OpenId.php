@@ -10,7 +10,7 @@
 
 namespace ZendOpenId;
 
-use Zend\Http\Response;
+use Laminas\Http\Response;
 
 /**
  * Static class that contains common utility functions for

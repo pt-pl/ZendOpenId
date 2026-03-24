@@ -10,7 +10,7 @@
 
 namespace ZendOpenId\Provider;
 
-use Zend\Http\Response;
+use Laminas\Http\Response;
 use ZendOpenId\OpenId;
 use ZendOpenId\Extension;
 

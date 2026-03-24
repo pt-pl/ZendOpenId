@@ -11,7 +11,7 @@
 namespace ZendOpenIdTest;
 
 use PHPUnit_Framework_TestCase as TestCase;
-use Zend\Http;
+use Laminas\Http;
 use ZendOpenId\OpenId;
 use ZendOpenId\Consumer\GenericConsumer as Consumer;
 use ZendOpenId\Consumer\Storage;

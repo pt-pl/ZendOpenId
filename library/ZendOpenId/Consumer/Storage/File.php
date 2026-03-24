@@ -10,7 +10,7 @@
 
 namespace ZendOpenId\Consumer\Storage;
 
-use Zend\Stdlib\ErrorHandler;
+use Laminas\Stdlib\ErrorHandler;
 use ZendOpenId\Exception;
 
 /**

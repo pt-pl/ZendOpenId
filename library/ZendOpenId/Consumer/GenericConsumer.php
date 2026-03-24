@@ -10,12 +10,12 @@
 
 namespace ZendOpenId\Consumer;
 
-use Zend\Http\Client as HttpClient;
-use Zend\Http\Request;
-use Zend\Http\Response;
+use Laminas\Http\Client as HttpClient;
+use Laminas\Http\Request;
+use Laminas\Http\Response;
 use ZendOpenId\OpenId;
 use ZendOpenId\Extension;
-use Zend\Session\Container as SessionContainer;
+use Laminas\Session\Container as SessionContainer;
 
 /**
  * OpenID consumer implementation

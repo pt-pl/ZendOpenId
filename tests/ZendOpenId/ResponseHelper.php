@@ -10,7 +10,7 @@
 
 namespace ZendOpenIdTest;
 
-use Zend\Http\Response;
+use Laminas\Http\Response;
 use ZendOpenId\OpenId;
 
 /**

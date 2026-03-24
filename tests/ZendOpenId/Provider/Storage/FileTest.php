@@ -10,7 +10,7 @@
 
 namespace ZendOpenIdTest\Provider\Storage;
 
-use Zend\OpenId;
+use Laminas\OpenId;
 use ZendOpenId\Provider\Storage;
 
 /**
