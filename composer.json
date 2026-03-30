@@ -4,9 +4,9 @@
 	"license": "BSD-3-Clause",
 	"require": {
 		"php": ">=8.1",
-		"laminas/laminas-http": "2.18.0",
-		"laminas/laminas-session": "2.17",
-		"laminas/laminas-eventmanager": "3.14.0"
+		"zendframework/zend-http": "~2.8.*",
+		"zendframework/zend-session": "2.8.*",
+		"zendframework/zend-eventmanager": "3.2.*"
 	},
 	"autoload": {
 		"psr-0": {
